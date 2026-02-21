@@ -1,0 +1,181 @@
+[
+  {
+    "Id": "c3cfd866-4f6e-4aeb-8948-7f414d179021",
+    "Name": "Josh Sy",
+    "GradeLevel": "9",
+    "Section": "Mapagpalaya",
+    "Items": [
+      {
+        "OrderType": "Combo: 2 pieces Wings \u002B 3 pieces Tenders",
+        "Quantity": 1,
+        "UnitPriceBd": 2.0,
+        "LineTotalBd": 2.0
+      }
+    ],
+    "TotalBd": 2.0,
+    "Status": "Completed",
+    "CreatedAt": "2026-02-18T05:27:13.8990306Z"
+  },
+  {
+    "Id": "991eba8b-ca56-4b3d-931d-0bb3eaa409b5",
+    "Name": "Josh Sy",
+    "GradeLevel": "9",
+    "Section": "Mapagpalaya",
+    "Items": [
+      {
+        "OrderType": "Garlic Parmesan - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      }
+    ],
+    "TotalBd": 1.2,
+    "Status": "Completed",
+    "CreatedAt": "2026-02-18T05:32:04.644261Z"
+  },
+  {
+    "Id": "10f307d4-498c-448c-b702-6754d1ab8e2f",
+    "Name": "Josh SY",
+    "GradeLevel": "12",
+    "Section": "Mapagpalaya",
+    "Items": [
+      {
+        "OrderType": "Buffalo - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      },
+      {
+        "OrderType": "Louisiana Hot - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      }
+    ],
+    "TotalBd": 2.4,
+    "Status": "Completed",
+    "CreatedAt": "2026-02-18T05:33:05.5308004Z"
+  },
+  {
+    "Id": "87cc850a-a7f2-4704-beb3-87fce6cb7f4f",
+    "Name": "Josh SY",
+    "GradeLevel": "12",
+    "Section": "Mapagpalaya",
+    "Items": [
+      {
+        "OrderType": "UmaiGod (Honey Soy) - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      }
+    ],
+    "TotalBd": 1.2,
+    "Status": "Completed",
+    "CreatedAt": "2026-02-18T05:35:30.8491882Z"
+  },
+  {
+    "Id": "1c727afa-4862-4f99-b7e1-d91e6099c031",
+    "Name": "Josh Sy",
+    "GradeLevel": "9",
+    "Section": "Mapagpalaya",
+    "Items": [
+      {
+        "OrderType": "UmaiGod (Honey Soy) - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      },
+      {
+        "OrderType": "Garlic Parmesan - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      },
+      {
+        "OrderType": "Louisiana Hot - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      },
+      {
+        "OrderType": "Buffalo - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      },
+      {
+        "OrderType": "Chicken Tenders (Plain) \u002B Ranch",
+        "Quantity": 1,
+        "UnitPriceBd": 1.6,
+        "LineTotalBd": 1.6
+      },
+      {
+        "OrderType": "Combo: 2 pieces Wings \u002B 3 pieces Tenders",
+        "Quantity": 1,
+        "UnitPriceBd": 2.0,
+        "LineTotalBd": 2.0
+      }
+    ],
+    "TotalBd": 8.4,
+    "Status": "Completed",
+    "CreatedAt": "2026-02-18T05:42:27.8132763Z"
+  },
+  {
+    "Id": "0e275ae6-0ec9-4196-9d45-e0002c8a32b6",
+    "Name": "Francois Semine",
+    "GradeLevel": "12",
+    "Section": "Mapagpalaya",
+    "Items": [
+      {
+        "OrderType": "Louisiana Hot - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      },
+      {
+        "OrderType": "Combo: 2 pieces Wings \u002B 3 pieces Tenders",
+        "Quantity": 1,
+        "UnitPriceBd": 2.0,
+        "LineTotalBd": 2.0
+      }
+    ],
+    "TotalBd": 3.2,
+    "Status": "Ready",
+    "CreatedAt": "2026-02-18T06:41:08.0402147Z"
+  },
+  {
+    "Id": "310adbdc-3637-49d6-b593-9c3dc9fe699c",
+    "Name": "Ali",
+    "GradeLevel": "12",
+    "Section": "Mapitagan",
+    "Items": [
+      {
+        "OrderType": "Combo: 2 pieces Wings \u002B 3 pieces Tenders",
+        "Quantity": 1,
+        "UnitPriceBd": 2.0,
+        "LineTotalBd": 2.0
+      },
+      {
+        "OrderType": "UmaiGod (Honey Soy) - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      },
+      {
+        "OrderType": "Garlic Parmesan - Chicken Wings",
+        "Quantity": 1,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 1.2
+      },
+      {
+        "OrderType": "Buffalo - Chicken Wings",
+        "Quantity": 3,
+        "UnitPriceBd": 1.2,
+        "LineTotalBd": 3.6
+      }
+    ],
+    "TotalBd": 8.0,
+    "Status": "Pending",
+    "CreatedAt": "2026-02-18T06:49:05.1928589Z"
+  }
+]

@@ -1,0 +1,19 @@
+# .NET Core
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# User specific
+config.json
+secrets.json
+appsettings.Development.json

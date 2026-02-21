@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Kiosk Order</title>
+  <link rel="stylesheet" href="/styles.css"/>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:;">
+</head>
+<body>
+  <header class="appbar">
+    <div class="brand">
+      <img data-brand-logo alt="Logo"/>
+      <div class="brand-title">On The Wings — Kiosk</div>
+    </div>
+    <div class="toolbar">
+      <span class="pill" id="connBadge">Checking connection…</span>
+      <a class="pill" href="/dashboard.html">Dashboard</a>
+    </div>
+  </header>
+  <div class="container grid-2">
+  <form id="order-form" class="card">
+    <label>
+      Name
+      <input id="name" name="name" required />
+    </label>
+    <div class="grid-2">
+      <label>
+        Grade Level
+        <select id="gradeLevel" name="gradeLevel" required>
+          <option value="">Select…</option>
+          <option>7</option>
+          <option>8</option>
+          <option>9</option>
+          <option>10</option>
+          <option>11</option>
+          <option>12</option>
+        </select>
+      </label>
+      <label>
+        Section
+        <input id="section" name="section" required />
+      </label>
+    </div>
+    <div class="card" style="padding:.8rem; margin:.4rem 0;">
+      <div class="grid-2">
+        <label>
+          Product
+          <select id="productSelect">
+            <option value="">Select…</option>
+          </select>
+        </label>
+        <label>
+          Quantity
+          <input id="productQty" type="number" min="1" value="1"/>
+        </label>
+      </div>
+      <div class="toolbar">
+        <button type="button" id="addItemBtn" class="pill">Add Item</button>
+        <span class="muted" id="addItemMsg"></span>
+      </div>
+    </div>
+    <div class="card" style="padding:.8rem">
+      <table id="itemsTable">
+        <thead>
+          <tr>
+            <th style="text-align:left">Item</th>
+            <th>Qty</th>
+            <th>Unit</th>
+            <th>Line Total</th>
+            <th>Remove</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="card" style="padding:.8rem; display:flex; justify-content:space-between; align-items:center;">
+      <div><strong>Order Total:</strong> <span id="orderTotal">—</span></div>
+      <div class="notice" id="notice"></div>
+    </div>
+    <button class="primary" type="submit" id="submitBtn" disabled>Submit Order</button>
+  </form>
+  <div class="card" style="padding:.8rem">
+    <strong>Summary:</strong>
+    <div style="margin-top:.4rem; display:flex; gap:1rem; flex-wrap:wrap;">
+      <span class="pill">Wings: 1.2 BD</span>
+      <span class="pill">Tenders + Ranch: 1.6 BD</span>
+      <span class="pill">Combo (2 Wings + 3 Tenders): 2.0 BD</span>
+    </div>
+  </div>
+  </div>
+  <script src="/brand.js"></script>
+  <script type="module" src="/kiosk.js" defer></script>
+</body>
+</html>
